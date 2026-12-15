@@ -19,10 +19,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/statechart",
-    "sourceTree": "a79a48c6970be3b63d6efefb0a306b7c87de88d0",
-    "importedAt": "2026-10-29",
+    "sourceTree": "19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

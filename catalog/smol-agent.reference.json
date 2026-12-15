@@ -190,6 +190,7 @@
     ],
     "tstack": [
       "agent-skills:babysit-pr",
+      "agent-skills:catch-up",
       "agent-skills:council",
       "agent-skills:file-pr",
       "agent-skills:full-send",
@@ -211,6 +212,7 @@
       "agent-skills:maintain-formal-verification-skill",
       "agent-skills:make-bot-ui",
       "agent-skills:no-comments",
+      "agent-skills:no-prose",
       "agent-skills:poteto-help",
       "agent-skills:poteto-mode",
       "agent-skills:principle-attack-the-premise",
@@ -224,6 +226,7 @@
       "agent-skills:principle-separate-before-serializing-shared-state",
       "agent-skills:principle-test-behavior-not-implementation",
       "agent-skills:reflect",
+      "agent-skills:reframe",
       "agent-skills:sharpen",
       "agent-skills:statechart",
       "agent-skills:swarm",

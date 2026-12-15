@@ -25,10 +25,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/unslop",
-    "sourceTree": "4e572dd70e5557f490e3991c52ea58f0dcee8936",
-    "importedAt": "2026-10-29",
+    "sourceTree": "3319d5baa095167501a128703a008446dd099d0c",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

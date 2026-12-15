@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/principle-explain-the-number",
-    "sourceTree": "7d97b8efd90780774b38ccb9dad1aa232bd51ff9",
-    "importedAt": "2026-10-29",
+    "sourceTree": "8461455edc3b13feef93aba9a600b3af16f4a2f9",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

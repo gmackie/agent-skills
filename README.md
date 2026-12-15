@@ -20,7 +20,7 @@ The repo also carries pinned, attributed copies of selected upstream skills.
 Their repository URLs, revisions, source paths, and import metadata live in
 [`catalog/upstream-sources.json`](catalog/upstream-sources.json); license
 notices are collected in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-The catalog includes all 9 of Theo Browne's tstack skills and all 58 official
+The catalog includes all 10 of Theo Browne's tstack skills and all 60 official
 Poteto pstack skills, alongside selected Matt Pocock and dmmulroy anti-slop
 skills, plus pinned first-party Expo,
 Anthropic Playwright, Cloudflare, Microsoft Playwright, Supabase Postgres, and

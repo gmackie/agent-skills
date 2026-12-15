@@ -16,14 +16,14 @@ The exact machine-readable inventory lives in
 [`catalog/upstream-sources.json`](../catalog/upstream-sources.json). The current
 curated import includes complete workflow collections and selected skills from:
 
-- [Theo Browne’s tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af)
-- [Cursor pstack](https://github.com/cursor/plugins/tree/1ba91fc25c0977741dd0e267849e6234b037ed0a/pstack)
+- [Theo Browne’s tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414)
+- [Cursor pstack](https://github.com/cursor/plugins/tree/7ec19946f5c1ff5b82155f0b52f60f3c57781abe/pstack)
 - [Matt Pocock's skills](https://github.com/mattpocock/skills/tree/84fdeffd12f2ee307994d1eb6feb48173b6e0502)
 - [Dillon Mulroy's anti-slop](https://github.com/dmmulroy/anti-slop/tree/9b80d9a5c317d3af94d88a577bdbde4d9a45f7be)
 
 These are vendored copies at reviewed revisions. The original 50-skill seed
 is documented in the historical ranking. The current catalog includes all
-9 tstack and 58 pstack skills, alongside 19 Matt Pocock skills, 1 dmmulroy
+10 tstack and 60 pstack skills, alongside 19 Matt Pocock skills, 1 dmmulroy
 anti-slop skill, and 31 official platform skills. Updating one requires a new pinned revision, a reviewed
 diff, refreshed provenance, and catalog tests.
 

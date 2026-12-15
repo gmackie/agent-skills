@@ -1,13 +1,13 @@
 ---
 name: ketchup
 description: >
-  Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup.
+  Use for /ketchup or when a workflow explicitly calls ketchup. For ordinary catch-up requests, prefer tstack's catch-up when available. Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone.
 license: MIT
 metadata:
   tags: "pstack,workflow"
   groups: "pstack"
   invocation: "user"
-  source: "https://github.com/cursor/plugins@1ba91fc25c0977741dd0e267849e6234b037ed0a:pstack/skills/ketchup"
+  source: "https://github.com/cursor/plugins@7ec19946f5c1ff5b82155f0b52f60f3c57781abe:pstack/skills/ketchup"
 ---
 
 # Ketchup

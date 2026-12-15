@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/principle-test-behavior-not-implementation",
-    "sourceTree": "7fa3d5dba8496dcd08278a99903a2dfb58a2e179",
-    "importedAt": "2026-10-29",
+    "sourceTree": "76d920dd320db21e8e8bc2a316554acfb1d23263",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

@@ -19,10 +19,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/automate-me",
-    "sourceTree": "7d67c5679fbfc6b18cb582f1915be5a98f8e0d5f",
-    "importedAt": "2026-10-29",
+    "sourceTree": "de8885f352a7d778a560ea34d203fc3ab5b7055a",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

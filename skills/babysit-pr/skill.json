@@ -23,10 +23,10 @@
   "provenance": {
     "sourceId": "theo-tstack",
     "sourceRepository": "https://github.com/t3dotgg/tstack",
-    "sourceRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+    "sourceRevision": "b4260d887cf22bd26617cdf86847138577d46414",
     "sourcePath": "skills/babysit-pr",
-    "sourceTree": "7b4e3e4e0f8b53a1fd049d6a27d5f998395ace52",
-    "importedAt": "2026-10-29",
+    "sourceTree": "0ca84e22a287f5e7e80800f45f1fbb1ae8621688",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

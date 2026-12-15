@@ -4,13 +4,13 @@
   "sources": {
     "cursor-pstack": {
       "repository": "https://github.com/cursor/plugins",
-      "revision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+      "revision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
       "subdirectory": "pstack",
       "license": "MIT",
       "licenseFile": "third-party/cursor-pstack/LICENSE",
       "author": "Lauren Tan",
-      "skillCount": 58,
-      "importedAt": "2026-10-29"
+      "skillCount": 60,
+      "importedAt": "2026-12-14"
     },
     "mattpocock-skills": {
       "repository": "https://github.com/mattpocock/skills",
@@ -78,13 +78,13 @@
     },
     "theo-tstack": {
       "repository": "https://github.com/t3dotgg/tstack",
-      "revision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+      "revision": "b4260d887cf22bd26617cdf86847138577d46414",
       "subdirectory": ".",
       "license": "MIT",
       "licenseFile": "third-party/theo-tstack/LICENSE",
       "author": "Theo Browne",
-      "skillCount": 9,
-      "importedAt": "2026-10-29"
+      "skillCount": 10,
+      "importedAt": "2026-12-14"
     }
   },
   "imports": [
@@ -817,7 +817,24 @@
       "skillId": "babysit-pr",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/babysit-pr",
-      "sourceTree": "7b4e3e4e0f8b53a1fd049d6a27d5f998395ace52",
+      "sourceTree": "0ca84e22a287f5e7e80800f45f1fbb1ae8621688",
+      "tags": [
+        "tstack",
+        "workflow"
+      ],
+      "groupIds": [
+        "tstack"
+      ],
+      "supportedAgents": [
+        "codex",
+        "claude-code"
+      ]
+    },
+    {
+      "skillId": "catch-up",
+      "sourceId": "theo-tstack",
+      "sourcePath": "skills/catch-up",
+      "sourceTree": "eb913f41edd594e313908dfe787d76a0bc10082f",
       "tags": [
         "tstack",
         "workflow"
@@ -834,7 +851,7 @@
       "skillId": "council",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/council",
-      "sourceTree": "ed352dce7c3f58076bdd0723927a308e284c3031",
+      "sourceTree": "a1755cc3dd5552089d6f57e63bca1a884b0f4da1",
       "tags": [
         "tstack",
         "workflow"
@@ -851,7 +868,7 @@
       "skillId": "file-pr",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/file-pr",
-      "sourceTree": "04b5dff2274053132e131912257c82c4d8141dd0",
+      "sourceTree": "41776bef25932b4327776d5da94c0989f31dc63f",
       "tags": [
         "tstack",
         "workflow"
@@ -868,7 +885,7 @@
       "skillId": "full-send",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/full-send",
-      "sourceTree": "de21961fbb3f6892ab4ea1fb2b58e0f95debec87",
+      "sourceTree": "587876e9f070885b28ca1d89239068a82d978ed8",
       "tags": [
         "tstack",
         "workflow"
@@ -885,7 +902,7 @@
       "skillId": "full-stop",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/full-stop",
-      "sourceTree": "16f14dba1ab91a1f7fbcce387b6b96cdd15fc4f5",
+      "sourceTree": "d6c9563e122ce8f0f5dc0f2582480236f8019100",
       "tags": [
         "tstack",
         "workflow"
@@ -902,7 +919,7 @@
       "skillId": "leaving-pr-comments",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/leaving-pr-comments",
-      "sourceTree": "3905d758fb70b4e660038456f86ac02343a3dedf",
+      "sourceTree": "676a9387a6b4a9e0d3ac2ed0eca3e86fe97598c0",
       "tags": [
         "tstack",
         "workflow"
@@ -919,7 +936,7 @@
       "skillId": "modernize",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/modernize",
-      "sourceTree": "149f54a0835d2da770b564eb8624f1e3618a33a7",
+      "sourceTree": "270a6d4356e0150a81d595023b9f5a5951ced560",
       "tags": [
         "tstack",
         "workflow"
@@ -936,7 +953,7 @@
       "skillId": "sol-loop",
       "sourceId": "theo-tstack",
       "sourcePath": "skills/sol-loop",
-      "sourceTree": "9d2b1c1b00bf54e1b4e6e6243aec6d39037ce624",
+      "sourceTree": "1e5b5a3b5469af92676b2aa711933664848ce470",
       "tags": [
         "tstack",
         "workflow"
@@ -970,7 +987,7 @@
       "skillId": "architect",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/architect",
-      "sourceTree": "29891f4b7ff7e4824d0742b15cf920bd428e12e8",
+      "sourceTree": "c251a8599b9d9bb90d366eae92f542ba3fe5c773",
       "tags": [
         "architecture",
         "cursor",
@@ -989,7 +1006,7 @@
       "skillId": "arena",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/arena",
-      "sourceTree": "276eb958ee333a81105a66ef3f417b72ddf88126",
+      "sourceTree": "817d869a7b0080e9c13871da8fa7166a70ff496a",
       "tags": [
         "comparison",
         "cursor",
@@ -1008,7 +1025,7 @@
       "skillId": "automate-me",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/automate-me",
-      "sourceTree": "7d67c5679fbfc6b18cb582f1915be5a98f8e0d5f",
+      "sourceTree": "de8885f352a7d778a560ea34d203fc3ab5b7055a",
       "tags": [
         "pstack",
         "workflow"
@@ -1024,7 +1041,7 @@
       "skillId": "benchmark-checklist",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/benchmark-checklist",
-      "sourceTree": "7c402481a0934533cb49cdce811b362cf99ef641",
+      "sourceTree": "95621ebe5e1571f3689186adc741c2de2ab96552",
       "tags": [
         "pstack",
         "workflow"
@@ -1040,7 +1057,7 @@
       "skillId": "blast-radius",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/blast-radius",
-      "sourceTree": "9437b18aef01b61d24b57d0fd3de24386398b643",
+      "sourceTree": "88d9b57545971959dd93878d6c6ac7f3a84737b8",
       "tags": [
         "pstack",
         "review",
@@ -1128,7 +1145,7 @@
       "skillId": "figure-it-out",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/figure-it-out",
-      "sourceTree": "7ba3256093e27828e829cf8f0ac63f476b32bf1e",
+      "sourceTree": "cf79a57fddc5869cda3cf8a4e18e2d0fd041a447",
       "tags": [
         "autonomy",
         "execution",
@@ -1149,7 +1166,7 @@
       "skillId": "how",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/how",
-      "sourceTree": "3fd1c05ec675e7225d51e19e8ec80b92217adfbf",
+      "sourceTree": "9c370cd686f570877a24997e9ccfba0f49096f00",
       "tags": [
         "architecture",
         "code-understanding",
@@ -1285,7 +1302,23 @@
       "skillId": "no-comments",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/no-comments",
-      "sourceTree": "3a09487f06a3fcf9e313d397a29f5d2efde9283f",
+      "sourceTree": "6708dc37f8e2695b0063a60e06dcdc451eed5355",
+      "tags": [
+        "pstack",
+        "workflow"
+      ],
+      "groupIds": [
+        "pstack"
+      ],
+      "supportedAgents": [
+        "cursor"
+      ]
+    },
+    {
+      "skillId": "no-prose",
+      "sourceId": "cursor-pstack",
+      "sourcePath": "pstack/skills/no-prose",
+      "sourceTree": "221bc2aea0566c0fdea2d75e7c393d502c81f223",
       "tags": [
         "pstack",
         "workflow"
@@ -1301,7 +1334,7 @@
       "skillId": "poteto-help",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/poteto-help",
-      "sourceTree": "f0670fe669e944b4a42f027bd440aa21d50e46f8",
+      "sourceTree": "6eff305c109287c22d9f39fb553961578391b003",
       "tags": [
         "pstack",
         "workflow"
@@ -1317,7 +1350,7 @@
       "skillId": "poteto-mode",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/poteto-mode",
-      "sourceTree": "432d3d07ede504b492a3711443f5a0a602a8b811",
+      "sourceTree": "810981124b3a2f296ec4de56e4cae1d3dc92116a",
       "tags": [
         "pstack",
         "workflow"
@@ -1333,7 +1366,7 @@
       "skillId": "principle-attack-the-premise",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-attack-the-premise",
-      "sourceTree": "0b0de55b1f1e7a989a10dd8680f01a67ef378ebc",
+      "sourceTree": "c82bc65197a802bce740f4a65d39e9c600c79013",
       "tags": [
         "pstack",
         "workflow"
@@ -1352,7 +1385,7 @@
       "skillId": "principle-boundary-discipline",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-boundary-discipline",
-      "sourceTree": "743b098e6874a93b11e9f4d5843c79a243580ae2",
+      "sourceTree": "d7c9f885052de6177eb888c51c22285f4d225278",
       "tags": [
         "execution",
         "pstack",
@@ -1373,7 +1406,7 @@
       "skillId": "principle-build-the-lever",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-build-the-lever",
-      "sourceTree": "dd1ee184f4f4d585e42a006f0a1837afdbb3d627",
+      "sourceTree": "12058cceb18fcc376d4d4769f4f6712f1ed28b62",
       "tags": [
         "automation",
         "execution",
@@ -1453,7 +1486,7 @@
       "skillId": "principle-explain-the-number",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-explain-the-number",
-      "sourceTree": "7d97b8efd90780774b38ccb9dad1aa232bd51ff9",
+      "sourceTree": "8461455edc3b13feef93aba9a600b3af16f4a2f9",
       "tags": [
         "pstack",
         "workflow"
@@ -1472,7 +1505,7 @@
       "skillId": "principle-fix-root-causes",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-fix-root-causes",
-      "sourceTree": "f1075eead43f95cd9896381345ff28f0da7e1aea",
+      "sourceTree": "6edd70a10872c757a49aac1d0b7a34e696901ac3",
       "tags": [
         "debugging",
         "pstack",
@@ -1493,7 +1526,7 @@
       "skillId": "principle-foundational-thinking",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-foundational-thinking",
-      "sourceTree": "5880f6577956b14ee4ee89cb72c03fd8bd82a5ac",
+      "sourceTree": "49fc29c7f64b8f1e0ed56d2359c53243cc4e37d6",
       "tags": [
         "architecture",
         "data-modeling",
@@ -1556,7 +1589,7 @@
       "skillId": "principle-make-operations-idempotent",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-make-operations-idempotent",
-      "sourceTree": "5111ac1acc6584dad178af96174140ee5b29bca4",
+      "sourceTree": "8fe8816c3620993245104a14bd83536b4362fda8",
       "tags": [
         "operations",
         "pstack",
@@ -1596,7 +1629,7 @@
       "skillId": "principle-minimize-reader-load",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-minimize-reader-load",
-      "sourceTree": "f64929f93ffd334f36699b83f53ee7155c4a2063",
+      "sourceTree": "83722d6d8707f842217b7e1e611b77933c1eb4a8",
       "tags": [
         "architecture",
         "maintainability",
@@ -1617,7 +1650,7 @@
       "skillId": "principle-model-the-domain",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-model-the-domain",
-      "sourceTree": "6ea2f64ebf635cb2eb8391197e40f32e5f841557",
+      "sourceTree": "90e1d94729175ce6899cc57e5b0250dbf73de8b4",
       "tags": [
         "pstack",
         "workflow"
@@ -1676,7 +1709,7 @@
       "skillId": "principle-prove-it-works",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-prove-it-works",
-      "sourceTree": "41e2142b6479db1dfdb9c2a3b856a895af61089d",
+      "sourceTree": "71f6ab944f3fc9d5bb9b1b261edfa80ded54b96c",
       "tags": [
         "deployment",
         "pstack",
@@ -1716,7 +1749,7 @@
       "skillId": "principle-separate-before-serializing-shared-state",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-separate-before-serializing-shared-state",
-      "sourceTree": "89505c32f2d472da415e7696a6893ad28e108c5f",
+      "sourceTree": "15bc5fb33e9b5848d3400857ebeac175044dc6c8",
       "tags": [
         "pstack",
         "workflow"
@@ -1735,7 +1768,7 @@
       "skillId": "principle-sequence-verifiable-units",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-sequence-verifiable-units",
-      "sourceTree": "c1b345dcea21e3d58e7012f8e6547974d295fb3a",
+      "sourceTree": "af35037d5f04bacc0654b6e05732d7ca37ff3023",
       "tags": [
         "execution",
         "planning",
@@ -1777,7 +1810,7 @@
       "skillId": "principle-test-behavior-not-implementation",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-test-behavior-not-implementation",
-      "sourceTree": "7fa3d5dba8496dcd08278a99903a2dfb58a2e179",
+      "sourceTree": "76d920dd320db21e8e8bc2a316554acfb1d23263",
       "tags": [
         "pstack",
         "workflow"
@@ -1796,7 +1829,7 @@
       "skillId": "principle-type-system-discipline",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/principle-type-system-discipline",
-      "sourceTree": "32850aaddd70478a6dacb153bbcef8532bf7d626",
+      "sourceTree": "5847636501d4a92dc1173a30fc09475fe22fbbca",
       "tags": [
         "architecture",
         "pstack",
@@ -1817,7 +1850,7 @@
       "skillId": "recall",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/recall",
-      "sourceTree": "4dd0f8b495008fc106b2314401f91bc9cf96ed7f",
+      "sourceTree": "77a2d24005b6faec04b0e3f3ec88aff401366da0",
       "tags": [
         "continuity",
         "cursor",
@@ -1836,7 +1869,23 @@
       "skillId": "reflect",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/reflect",
-      "sourceTree": "fbc98c056509e9ee3dfceebbc0acfa4591491cc2",
+      "sourceTree": "e55de8143f337465bbbe2a7320065c4c9e7f14fe",
+      "tags": [
+        "pstack",
+        "workflow"
+      ],
+      "groupIds": [
+        "pstack"
+      ],
+      "supportedAgents": [
+        "cursor"
+      ]
+    },
+    {
+      "skillId": "reframe",
+      "sourceId": "cursor-pstack",
+      "sourcePath": "pstack/skills/reframe",
+      "sourceTree": "69c91262372cacf9182c0434077c4b8c844a9ebf",
       "tags": [
         "pstack",
         "workflow"
@@ -1852,7 +1901,7 @@
       "skillId": "setup-pstack",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/setup-pstack",
-      "sourceTree": "800811ddcb1d1d1831bfd853cfad14429a3d6842",
+      "sourceTree": "cf3e8c659fce501f1ca6a442080bf0aebef5a4bd",
       "tags": [
         "configuration",
         "cursor",
@@ -1870,7 +1919,7 @@
       "skillId": "sharpen",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/sharpen",
-      "sourceTree": "726fcb216692c5a2ad78b5c2ae19c2e6ac66cb67",
+      "sourceTree": "672ef555c7b4c24b4a5bd016647c5d836a1d6aa6",
       "tags": [
         "pstack",
         "workflow"
@@ -1886,7 +1935,7 @@
       "skillId": "show-me-your-work",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/show-me-your-work",
-      "sourceTree": "118c0642360ab53de52b3f8dd044102567dbcaa9",
+      "sourceTree": "80bcb3fb2a32b128b802ba77b6a67134f7070568",
       "tags": [
         "cursor",
         "evidence",
@@ -1905,7 +1954,7 @@
       "skillId": "statechart",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/statechart",
-      "sourceTree": "a79a48c6970be3b63d6efefb0a306b7c87de88d0",
+      "sourceTree": "19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4",
       "tags": [
         "pstack",
         "workflow"
@@ -1921,7 +1970,7 @@
       "skillId": "swarm",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/swarm",
-      "sourceTree": "4a1abb26cce3450f9b14056109f974edaeff4ec1",
+      "sourceTree": "926ab8108eab72c37e2e841eaf137a7430146910",
       "tags": [
         "pstack",
         "workflow"
@@ -1958,7 +2007,7 @@
       "skillId": "teach",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/teach",
-      "sourceTree": "3ee517292dae0476dc516f9f3805c08fb943c6ff",
+      "sourceTree": "f8530de72921e487b8b1e5d53a0f7867d31d6053",
       "tags": [
         "pstack",
         "workflow"
@@ -1974,7 +2023,7 @@
       "skillId": "technical-writing",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/technical-writing",
-      "sourceTree": "f35560fd015d95ae92eb3c7414d3a48065299dfa",
+      "sourceTree": "545f2339fc1812c1b8343dec8937054a0dc29155",
       "tags": [
         "documentation",
         "pstack",
@@ -2016,7 +2065,7 @@
       "skillId": "unslop",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/unslop",
-      "sourceTree": "4e572dd70e5557f490e3991c52ea58f0dcee8936",
+      "sourceTree": "3319d5baa095167501a128703a008446dd099d0c",
       "tags": [
         "anti-slop",
         "cross-agent",
@@ -2038,7 +2087,7 @@
       "skillId": "why",
       "sourceId": "cursor-pstack",
       "sourcePath": "pstack/skills/why",
-      "sourceTree": "ba549f92c3a8dc1506b21674e8794eb980019bf3",
+      "sourceTree": "2608dc2d93794dd7060b826b81b6da0be6bc673c",
       "tags": [
         "cursor",
         "evidence",

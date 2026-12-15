@@ -19,10 +19,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/sharpen",
-    "sourceTree": "726fcb216692c5a2ad78b5c2ae19c2e6ac66cb67",
-    "importedAt": "2026-10-29",
+    "sourceTree": "672ef555c7b4c24b4a5bd016647c5d836a1d6aa6",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

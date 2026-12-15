@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/principle-separate-before-serializing-shared-state",
-    "sourceTree": "89505c32f2d472da415e7696a6893ad28e108c5f",
-    "importedAt": "2026-10-29",
+    "sourceTree": "15bc5fb33e9b5848d3400857ebeac175044dc6c8",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

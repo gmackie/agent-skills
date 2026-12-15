@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/architect",
-    "sourceTree": "29891f4b7ff7e4824d0742b15cf920bd428e12e8",
-    "importedAt": "2026-10-29",
+    "sourceTree": "c251a8599b9d9bb90d366eae92f542ba3fe5c773",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

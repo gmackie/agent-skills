@@ -7,7 +7,7 @@ metadata:
   tags: "tstack,workflow"
   groups: "tstack"
   invocation: "user"
-  source: "https://github.com/t3dotgg/tstack@1085050f3baed1ac724caa4a8166145fb2ac88af:skills/takeover"
+  source: "https://github.com/t3dotgg/tstack@b4260d887cf22bd26617cdf86847138577d46414:skills/takeover"
 ---
 
 # Takeover

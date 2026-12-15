@@ -24,10 +24,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/blast-radius",
-    "sourceTree": "9437b18aef01b61d24b57d0fd3de24386398b643",
-    "importedAt": "2026-10-29",
+    "sourceTree": "88d9b57545971959dd93878d6c6ac7f3a84737b8",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

@@ -24,10 +24,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/principle-fix-root-causes",
-    "sourceTree": "f1075eead43f95cd9896381345ff28f0da7e1aea",
-    "importedAt": "2026-10-29",
+    "sourceTree": "6edd70a10872c757a49aac1d0b7a34e696901ac3",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

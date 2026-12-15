@@ -7,7 +7,7 @@ metadata:
   tags: "context,continuity,orchestration,pstack"
   groups: "core-quality"
   invocation: "user"
-  source: "https://github.com/cursor/plugins@1ba91fc25c0977741dd0e267849e6234b037ed0a:pstack/skills/principle-guard-the-context-window"
+  source: "https://github.com/cursor/plugins@7ec19946f5c1ff5b82155f0b52f60f3c57781abe:pstack/skills/principle-guard-the-context-window"
 ---
 
 # Guard the Context Window

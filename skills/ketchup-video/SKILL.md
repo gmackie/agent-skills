@@ -1,13 +1,13 @@
 ---
 name: ketchup-video
 description: >
-  Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.
+  Use for /ketchup-video or when a workflow explicitly calls ketchup-video. For ordinary catch-up requests, prefer tstack's catch-up when available. Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.
 license: MIT
 metadata:
   tags: "pstack,workflow"
   groups: "pstack"
   invocation: "user"
-  source: "https://github.com/cursor/plugins@1ba91fc25c0977741dd0e267849e6234b037ed0a:pstack/skills/ketchup-video"
+  source: "https://github.com/cursor/plugins@7ec19946f5c1ff5b82155f0b52f60f3c57781abe:pstack/skills/ketchup-video"
 ---
 
 # Ketchup video

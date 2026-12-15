@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/recall",
-    "sourceTree": "4dd0f8b495008fc106b2314401f91bc9cf96ed7f",
-    "importedAt": "2026-10-29",
+    "sourceTree": "77a2d24005b6faec04b0e3f3ec88aff401366da0",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

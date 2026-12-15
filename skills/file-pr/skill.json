@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "theo-tstack",
     "sourceRepository": "https://github.com/t3dotgg/tstack",
-    "sourceRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+    "sourceRevision": "b4260d887cf22bd26617cdf86847138577d46414",
     "sourcePath": "skills/file-pr",
-    "sourceTree": "04b5dff2274053132e131912257c82c4d8141dd0",
-    "importedAt": "2026-10-29",
+    "sourceTree": "41776bef25932b4327776d5da94c0989f31dc63f",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

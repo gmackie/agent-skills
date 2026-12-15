@@ -7,7 +7,7 @@ metadata:
   tags: "pstack,quality,review,typescript"
   groups: "typescript-evidence"
   invocation: "model"
-  source: "https://github.com/cursor/plugins@1ba91fc25c0977741dd0e267849e6234b037ed0a:pstack/skills/typescript-best-practices"
+  source: "https://github.com/cursor/plugins@7ec19946f5c1ff5b82155f0b52f60f3c57781abe:pstack/skills/typescript-best-practices"
 ---
 
 # TypeScript best practices

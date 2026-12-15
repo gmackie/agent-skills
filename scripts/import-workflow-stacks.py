@@ -131,6 +131,15 @@ def import_stack(source_id, checkout, manifest, catalog):
         summary = description(frontmatter).replace('\\"', '"')
         if skill_id == "unslop":
             summary += " Must always apply."
+        elif skill_id == "catch-up":
+            summary += (" Also use for 'catchup'. Check live work and either close obsolete work"
+                        " or rebase and summarize active work where permitted.")
+        elif skill_id in {"ketchup", "ketchup-video"}:
+            # Preserve pstack's explicit invocation when the portable header
+            # omits Cursor's disable-model-invocation flag.
+            summary = summary.removesuffix(f" Use for /{skill_id}.")
+            summary = (f"Use for /{skill_id} or when a workflow explicitly calls {skill_id}."
+                       f" For ordinary catch-up requests, prefer tstack's catch-up when available. {summary}")
         header = f"---\nname: {skill_id}\ndescription: >\n  {summary}\nlicense: MIT\nmetadata:\n"
         for key, value in {
             "tags": ",".join(tags), "groups": ",".join(group_ids),

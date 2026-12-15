@@ -1,0 +1,35 @@
+{
+  "id": "catch-up",
+  "kind": "skill",
+  "version": 1,
+  "tags": [
+    "tstack",
+    "workflow"
+  ],
+  "groupIds": [
+    "tstack"
+  ],
+  "invocation": "user",
+  "runtimePackages": [
+    "gh"
+  ],
+  "supportedAgents": [
+    "codex",
+    "claude-code"
+  ],
+  "helperTools": [],
+  "mcpServers": [],
+  "provenance": {
+    "sourceId": "theo-tstack",
+    "sourceRepository": "https://github.com/t3dotgg/tstack",
+    "sourceRevision": "b4260d887cf22bd26617cdf86847138577d46414",
+    "sourcePath": "skills/catch-up",
+    "sourceTree": "eb913f41edd594e313908dfe787d76a0bc10082f",
+    "importedAt": "2026-12-14",
+    "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
+  },
+  "outputs": {
+    "skillPath": "skills/catch-up",
+    "skillFile": "skills/catch-up/SKILL.md"
+  }
+}

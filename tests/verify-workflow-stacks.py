@@ -11,7 +11,7 @@ manifest = json.loads((root / "catalog/upstream-sources.json").read_text())
 catalog = json.loads((root / "catalog/installable-skills.json").read_text())
 listed = [skill_id for group in catalog["groups"] for skill_id in group["skillIds"]]
 tstack_ids = {
-    "babysit-pr", "council", "file-pr", "full-send", "full-stop",
+    "babysit-pr", "catch-up", "council", "file-pr", "full-send", "full-stop",
     "leaving-pr-comments", "modernize", "sol-loop", "takeover",
 }
 for source_id in ("theo-tstack", "cursor-pstack"):
@@ -24,7 +24,7 @@ for source_id in ("theo-tstack", "cursor-pstack"):
     if source_id == "theo-tstack":
         assert ids == tstack_ids
     else:
-        assert {"poteto-mode", "poteto-help", "setup-pstack", "statechart", "no-comments", "swarm", "teach"} <= ids
+        assert {"poteto-mode", "poteto-help", "setup-pstack", "statechart", "no-comments", "no-prose", "reframe", "ketchup", "swarm", "teach"} <= ids
         assert len([skill_id for skill_id in ids if skill_id.startswith("principle-")]) == 24
     for item in imports:
         skill_id = item["skillId"]
@@ -43,12 +43,20 @@ for source_id in ("theo-tstack", "cursor-pstack"):
         assert f"{source['repository']}@{source['revision']}:{item['sourcePath']}" in markdown, skill_id
         assert "disable-model-invocation:" not in markdown.split("---", 2)[1], skill_id
 
+catch_up = (root / "skills/catch-up/SKILL.md").read_text()
+assert "catch me up" in catch_up and "leaving-pr-comments" in catch_up
+assert "--force-with-lease" in catch_up and "t3_thread_organize" in catch_up
+assert "'catchup'" in catch_up.split("---", 2)[1]
+for command in ("ketchup", "ketchup-video"):
+    header = (root / f"skills/{command}/SKILL.md").read_text().split("---", 2)[1]
+    assert f"Use for /{command} or when a workflow explicitly calls {command}." in header
+    assert "prefer tstack's catch-up" in header
 assert json.loads((root / "skills/poteto-mode/skill.json").read_text())["supportedAgents"] == ["cursor"]
-assert len(list((root / "skills/poteto-mode/playbooks").glob("*.md"))) == 23
+assert len(list((root / "skills/poteto-mode/playbooks").glob("*.md"))) == 22
 for path in (
     "babysit-pr/scripts/pr-wait",
     "full-send/agents/openai.yaml",
-    "poteto-mode/scripts/check-plan.mjs",
+    "poteto-mode/scripts/worktree-audit.sh",
     "poteto-mode/scripts/watch-pr/watch-pr",
     "poteto-help/references/prompting.md",
     "statechart/scripts/statechart",
@@ -58,4 +66,4 @@ for path in (
 help_text = (root / "skills/poteto-help/SKILL.md").read_text()
 assert "](../../docs/" not in help_text
 assert f"/blob/{manifest['sources']['cursor-pstack']['revision']}/pstack/docs/" in help_text
-print("Workflow stacks verified: 9 tstack skills, 58 pstack skills, 23 playbooks.")
+print("Workflow stacks verified: 10 tstack skills, 60 pstack skills, 22 playbooks.")

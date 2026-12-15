@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "cursor-pstack",
     "sourceRepository": "https://github.com/cursor/plugins",
-    "sourceRevision": "1ba91fc25c0977741dd0e267849e6234b037ed0a",
+    "sourceRevision": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
     "sourcePath": "pstack/skills/principle-attack-the-premise",
-    "sourceTree": "0b0de55b1f1e7a989a10dd8680f01a67ef378ebc",
-    "importedAt": "2026-10-29",
+    "sourceTree": "c82bc65197a802bce740f4a65d39e9c600c79013",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {

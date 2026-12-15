@@ -562,6 +562,7 @@
       },
       "skillIds": [
         "babysit-pr",
+        "catch-up",
         "council",
         "file-pr",
         "full-send",
@@ -590,6 +591,7 @@
         "maintain-formal-verification-skill",
         "make-bot-ui",
         "no-comments",
+        "no-prose",
         "poteto-help",
         "poteto-mode",
         "principle-attack-the-premise",
@@ -603,6 +605,7 @@
         "principle-separate-before-serializing-shared-state",
         "principle-test-behavior-not-implementation",
         "reflect",
+        "reframe",
         "sharpen",
         "statechart",
         "swarm",

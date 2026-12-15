@@ -7,7 +7,7 @@ metadata:
   tags: "tstack,workflow"
   groups: "tstack"
   invocation: "user"
-  source: "https://github.com/t3dotgg/tstack@1085050f3baed1ac724caa4a8166145fb2ac88af:skills/file-pr"
+  source: "https://github.com/t3dotgg/tstack@b4260d887cf22bd26617cdf86847138577d46414:skills/file-pr"
 ---
 
 # File PR
@@ -40,10 +40,19 @@ GOOD
 
 > ✅ My "new worktree" default was ignored when starting new threads on existing worktrees. Super unintuitive. Now your preferences always apply.
 
-End the description with the public model name and harness that made the
-changes, for example `Created with <model> in <harness>.` Include subagent
-models that wrote part of the change. Use the model name the harness reports.
-If model identity is unavailable, name the harness without guessing a model.
+Include a brief Verification section stating how you proved the change (repro
+command output, temporary test run before cleanup, scenario run, or
+before/after captures). When no permanent test cleared the repo's bar, write
+`Tests kept: none` and show the proof instead.
+
+End the description with the model name and harness that made the changes, for
+example `Created with <model> in <harness>.` Include subagent models that wrote
+part of the change. Use the human-readable model name reported by the harness,
+runtime info, or model catalog rather than a raw slug. Treat models reported by
+the harness as public by default; do not omit or replace a known model name
+because it is newer than your training cutoff or unfamiliar. Use the harness
+name alone only when the harness does not expose a model identity, and never
+substitute another model's name.
 
 Before submission, check the title, description, quotes, and attachments for
 secrets and private details.

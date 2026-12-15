@@ -22,10 +22,10 @@
   "provenance": {
     "sourceId": "theo-tstack",
     "sourceRepository": "https://github.com/t3dotgg/tstack",
-    "sourceRevision": "1085050f3baed1ac724caa4a8166145fb2ac88af",
+    "sourceRevision": "b4260d887cf22bd26617cdf86847138577d46414",
     "sourcePath": "skills/sol-loop",
-    "sourceTree": "9d2b1c1b00bf54e1b4e6e6243aec6d39037ce624",
-    "importedAt": "2026-10-29",
+    "sourceTree": "1e5b5a3b5469af92676b2aa711933664848ce470",
+    "importedAt": "2026-12-14",
     "importMode": "vendored-with-frontmatter-metadata-and-unslop-overlay"
   },
   "outputs": {
