@@ -1,7 +1,7 @@
 ---
 name: recall
 description: >
-  Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work.
+  Use for /recall or to reconstruct a topic across chats. Examples include 'recall my work on X' and 'what have I been working on this week'. Check recent chat history, live state and shared records. For ordinary catch-up requests, prefer tstack's catch-up when available.
 license: MIT
 metadata:
   tags: "continuity,cursor,handoff,memory,pstack"

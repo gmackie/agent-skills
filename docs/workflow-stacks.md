@@ -12,6 +12,8 @@ All supporting files inside each skill directory are copied, including executabl
 
 Use tstack’s `catch-up` with `leaving-pr-comments` for “catch up”, “catch me up”, or “catchup”. This workflow checks live PRs and the default branch. Where permitted, it can close obsolete work, post a handoff, clean up task resources, settle a thread, or rebase and push with `--force-with-lease`.
 
+Use Cursor’s `/recall` to reconstruct a topic across chats, for example “recall my work on the importer this week”. The portable description omits the broad upstream triggers for returning to a thread, including when `core-quality` adds `recall` alongside tstack.
+
 For a read-only chat recap, explicitly request `/ketchup` in Cursor. The separate `/ketchup-video` command also renders a video. Both the video command and the autopilot playbook still call `ketchup` by name. The importer records these preferences in the portable descriptions and preserves the upstream workflows.
 
 ## Refresh the collections

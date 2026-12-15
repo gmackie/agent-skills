@@ -46,9 +46,20 @@ for source_id in ("theo-tstack", "cursor-pstack"):
 catch_up = (root / "skills/catch-up/SKILL.md").read_text()
 assert "catch me up" in catch_up and "leaving-pr-comments" in catch_up
 assert "--force-with-lease" in catch_up and "t3_thread_organize" in catch_up
-assert "'catchup'" in catch_up.split("---", 2)[1]
+# Compare the portable headers together, including recall in core-quality.
+# A workflow body or a reference to the hyphenated ID is not a trigger.
+headers = {
+    skill_id: (root / "skills" / skill_id / "SKILL.md").read_text().split("---", 2)[1]
+    for skill_id in listed
+}
+for phrase in ("catch up", "catch me up", "catchup"):
+    matches = {skill_id for skill_id, header in headers.items()
+               if re.search(rf"\b{phrase}\b", header, re.IGNORECASE)}
+    assert matches == {"catch-up"}, (phrase, matches)
+assert "/recall" in headers["recall"] and "across chats" in headers["recall"]
+assert "prefer tstack's catch-up" in headers["recall"]
 for command in ("ketchup", "ketchup-video"):
-    header = (root / f"skills/{command}/SKILL.md").read_text().split("---", 2)[1]
+    header = headers[command]
     assert f"Use for /{command} or when a workflow explicitly calls {command}." in header
     assert "prefer tstack's catch-up" in header
 assert json.loads((root / "skills/poteto-mode/skill.json").read_text())["supportedAgents"] == ["cursor"]

@@ -13,6 +13,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 MODE = "vendored-with-frontmatter-metadata-and-unslop-overlay"
 PORTABLE_AGENTS = ["codex", "claude-code", "cursor", "grok"]
+CATCH_UP_PREFERENCE = "For ordinary catch-up requests, prefer tstack's catch-up when available."
 
 
 def git(root, *arguments):
@@ -134,12 +135,19 @@ def import_stack(source_id, checkout, manifest, catalog):
         elif skill_id == "catch-up":
             summary += (" Also use for 'catchup'. Check live work and either close obsolete work"
                         " or rebase and summarize active work where permitted.")
+        elif skill_id == "recall":
+            # Cursor disables automatic invocation upstream. Its broad triggers
+            # would compete with tstack in the portable catalog.
+            summary = ("Use for /recall or to reconstruct a topic across chats."
+                       " Examples include 'recall my work on X' and 'what have I been working on this week'."
+                       " Check recent chat history, live state and shared records."
+                       f" {CATCH_UP_PREFERENCE}")
         elif skill_id in {"ketchup", "ketchup-video"}:
             # Preserve pstack's explicit invocation when the portable header
             # omits Cursor's disable-model-invocation flag.
             summary = summary.removesuffix(f" Use for /{skill_id}.")
             summary = (f"Use for /{skill_id} or when a workflow explicitly calls {skill_id}."
-                       f" For ordinary catch-up requests, prefer tstack's catch-up when available. {summary}")
+                       f" {CATCH_UP_PREFERENCE} {summary}")
         header = f"---\nname: {skill_id}\ndescription: >\n  {summary}\nlicense: MIT\nmetadata:\n"
         for key, value in {
             "tags": ",".join(tags), "groups": ",".join(group_ids),
