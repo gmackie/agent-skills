@@ -43,6 +43,10 @@ for source_id in ("theo-tstack", "cursor-pstack"):
         assert f"{source['repository']}@{source['revision']}:{item['sourcePath']}" in markdown, skill_id
         assert "disable-model-invocation:" not in markdown.split("---", 2)[1], skill_id
 
+babysit = (root / "skills/babysit-pr/SKILL.md").read_text()
+cleanup = (root / "scripts/overlays/babysit-pr.md").read_text()
+assert babysit.count(cleanup) == 1, "Refresh the babysit-pr cleanup instructions"
+
 catch_up = (root / "skills/catch-up/SKILL.md").read_text()
 assert "catch me up" in catch_up and "leaving-pr-comments" in catch_up
 assert "--force-with-lease" in catch_up and "t3_thread_organize" in catch_up

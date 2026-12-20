@@ -156,6 +156,9 @@ def import_stack(source_id, checkout, manifest, catalog):
         }.items():
             header += f"  {key}: {json.dumps(value)}\n"
         body = pin_external_links(body, upstream_file, source_root, source)
+        if source_id == "theo-tstack" and skill_id == "babysit-pr":
+            cleanup = (ROOT / "scripts/overlays/babysit-pr.md").read_text()
+            body = body.rstrip() + "\n\n" + cleanup
         normalized = subprocess.check_output(
             ["perl", str(ROOT / "scripts" / "unslop-punctuation.pl")],
             input=header + "---" + body, text=True,
