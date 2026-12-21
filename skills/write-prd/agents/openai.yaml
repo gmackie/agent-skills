@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a Launch PRD"
+  short_description: "Write detailed launch PRDs with testable SHIP outcomes"
+  default_prompt: "Use $write-prd to write a long-form launch PRD with customer outcomes, user journeys, acceptance scenarios and rollout decisions."
