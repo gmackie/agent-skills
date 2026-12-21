@@ -540,7 +540,8 @@
         "to-spec",
         "to-tickets",
         "triage",
-        "write-prd"
+        "write-prd",
+        "write-ship"
       ]
     },
     {

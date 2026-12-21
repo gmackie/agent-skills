@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a SHIP"
+  short_description: "Define a customer outcome, release tests and measures"
+  default_prompt: "Use $write-ship to turn this idea or PRD into a draft SHIP with a customer journey, release criteria and evidence of value."
