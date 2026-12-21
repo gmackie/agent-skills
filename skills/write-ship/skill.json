@@ -1,0 +1,25 @@
+{
+  "id": "write-ship",
+  "kind": "skill",
+  "version": 1,
+  "tags": [
+    "planning",
+    "product",
+    "outcomes"
+  ],
+  "groupIds": [
+    "issue-workflow"
+  ],
+  "invocation": "model",
+  "runtimePackages": [],
+  "supportedAgents": [
+    "codex",
+    "claude-code"
+  ],
+  "helperTools": [],
+  "mcpServers": [],
+  "outputs": {
+    "skillPath": "skills/write-ship",
+    "skillFile": "skills/write-ship/SKILL.md"
+  }
+}
