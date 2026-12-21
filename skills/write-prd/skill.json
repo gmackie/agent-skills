@@ -1,0 +1,16 @@
+{
+  "id": "write-prd",
+  "kind": "skill",
+  "version": 1,
+  "tags": ["planning", "product", "requirements"],
+  "groupIds": ["issue-workflow"],
+  "invocation": "model",
+  "runtimePackages": ["git", "python3"],
+  "supportedAgents": ["codex", "claude-code"],
+  "helperTools": [],
+  "mcpServers": [],
+  "outputs": {
+    "skillPath": "skills/write-prd",
+    "skillFile": "skills/write-prd/SKILL.md"
+  }
+}

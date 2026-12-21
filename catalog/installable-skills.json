@@ -532,14 +532,15 @@
     {
       "name": "issue-workflow",
       "label": "Issue workflow",
-      "description": "Explicit issue-tracker publishing and triage workflows.",
+      "description": "Product requirements, issue publishing and triage workflows.",
       "activation": {
         "mode": "manual"
       },
       "skillIds": [
         "to-spec",
         "to-tickets",
-        "triage"
+        "triage",
+        "write-prd"
       ]
     },
     {

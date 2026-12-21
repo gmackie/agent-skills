@@ -182,7 +182,8 @@
     "issue-workflow": [
       "agent-skills:to-spec",
       "agent-skills:to-tickets",
-      "agent-skills:triage"
+      "agent-skills:triage",
+      "agent-skills:write-prd"
     ],
     "repo-hygiene": [
       "agent-skills:resolving-merge-conflicts",
